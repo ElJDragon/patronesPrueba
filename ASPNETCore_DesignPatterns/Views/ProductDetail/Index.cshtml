@@ -1,0 +1,41 @@
+﻿@{
+    // esto es codigo C# en el frontend
+    // recuperar los datos guardados en el diccionario (ViewBag)
+    decimal totalLocal = (decimal)ViewBag.totalLocal;
+    decimal totalForeign = (decimal)ViewBag.totalForeign;
+    decimal localProfitAmount = (decimal)ViewBag.localProfitAmount;
+    decimal foreignProfitAmount = (decimal)ViewBag.foreignProfitAmount;
+    decimal totalGeneralProfit = (decimal)ViewBag.totalGeneralProfit;
+    decimal originalTotal = (decimal)ViewBag.originalTotal;
+}
+
+@* Aqui va el código HTML. Como ASPNET soporta BootStrap *@
+<div class="row">
+    <div class="col-12">
+        <h3>Detalles de Ganancias</h3>
+        <hr />
+        
+        <label>Monto Original: </label>
+        <b>@originalTotal.ToString("C2")</b>
+        <br /><br />
+
+        <label>Ganancia Local: </label>
+        <b>@localProfitAmount.ToString("C2")</b>
+        <br />
+        
+        <label>Total con Ganancia Local: </label>
+        <b>@totalLocal.ToString("C2")</b>
+        <br /><br />
+
+        <label>Ganancia Extranjera: </label>
+        <b>@foreignProfitAmount.ToString("C2")</b>
+        <br />
+
+        <label>Total con Ganancia Extranjera: </label>
+        <b>@totalForeign.ToString("C2")</b>
+        <br /><br />
+
+        <hr />
+        <h4>Total General de Ganancias: <span class="text-success">@totalGeneralProfit.ToString("C2")</span></h4>
+    </div>
+</div>

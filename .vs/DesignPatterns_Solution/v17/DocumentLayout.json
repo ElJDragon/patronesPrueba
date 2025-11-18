@@ -1,0 +1,538 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\utilities.designpatterns\\factorymethod-profit\\factories\\profitfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|solutionrelative:utilities.designpatterns\\factorymethod-profit\\factories\\profitfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\designpatternsimplementation\\factory method\\factories\\carfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|solutionrelative:designpatternsimplementation\\factory method\\factories\\carfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\utilities.designpatterns\\factorymethod-profit\\products\\foreignprofit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|solutionrelative:utilities.designpatterns\\factorymethod-profit\\products\\foreignprofit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\utilities.designpatterns\\singleton\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|solutionrelative:utilities.designpatterns\\singleton\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\utilities.designpatterns\\factorymethod-profit\\products\\localprofit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|solutionrelative:utilities.designpatterns\\factorymethod-profit\\products\\localprofit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\utilities.designpatterns\\factorymethod-profit\\iprofit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|solutionrelative:utilities.designpatterns\\factorymethod-profit\\iprofit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\utilities.designpatterns\\factorymethod-profit\\factories\\foreignprofitfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|solutionrelative:utilities.designpatterns\\factorymethod-profit\\factories\\foreignprofitfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\utilities.designpatterns\\factorymethod-profit\\factories\\localprofitfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{840A0AC1-51AD-433A-BB4F-1ED1C8BDBDF7}|Utilities.DesignPatterns\\Utilities.DesignPatterns.csproj|solutionrelative:utilities.designpatterns\\factorymethod-profit\\factories\\localprofitfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\views\\productdetail\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\views\\productdetail\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\controllers\\productdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\controllers\\productdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\configuration\\customconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\configuration\\customconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\designpatternsimplementation\\factory method\\products\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|solutionrelative:designpatternsimplementation\\factory method\\products\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\designpatternsimplementation\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|solutionrelative:designpatternsimplementation\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\designpatternsimplementation\\designpatternsimplementation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|solutionrelative:designpatternsimplementation\\designpatternsimplementation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\designpatternsimplementation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|solutionrelative:designpatternsimplementation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\designpatternsimplementation\\models\\salescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|solutionrelative:designpatternsimplementation\\models\\salescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\designpatternsimplementation\\repositorypattern\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DE9F2BD-9051-4F6C-962D-A588D624F8D2}|DesignPatternsImplementation\\DesignPatternsImplementation.csproj|solutionrelative:designpatternsimplementation\\repositorypattern\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|c:\\users\\user\\documents\\joshua universidad\\quinto\\patrones\\designpatterns\\designpatterns_solution\\aspnetcore_designpatterns\\configuration\\profitsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98CECE32-A2E4-4B64-A581-AD20122CE876}|ASPNETCore_DesignPatterns\\ASPNETCore_DesignPatterns.csproj|solutionrelative:aspnetcore_designpatterns\\configuration\\profitsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProfitSettings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Configuration\\ProfitSettings.cs",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Configuration\\ProfitSettings.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Configuration\\ProfitSettings.cs",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Configuration\\ProfitSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T16:10:32.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Log.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\Singleton\\Log.cs",
+              "RelativeDocumentMoniker": "Utilities.DesignPatterns\\Singleton\\Log.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\Singleton\\Log.cs",
+              "RelativeToolTip": "Utilities.DesignPatterns\\Singleton\\Log.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:58:32.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForeignProfit.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Products\\ForeignProfit.cs",
+              "RelativeDocumentMoniker": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Products\\ForeignProfit.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Products\\ForeignProfit.cs",
+              "RelativeToolTip": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Products\\ForeignProfit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:58:14.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProfitFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\ProfitFactory.cs",
+              "RelativeDocumentMoniker": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\ProfitFactory.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\ProfitFactory.cs",
+              "RelativeToolTip": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\ProfitFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:58:12.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LocalProfitFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\LocalProfitFactory.cs",
+              "RelativeDocumentMoniker": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\LocalProfitFactory.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\LocalProfitFactory.cs",
+              "RelativeToolTip": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\LocalProfitFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:58:08.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ForeignProfitFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\ForeignProfitFactory.cs",
+              "RelativeDocumentMoniker": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\ForeignProfitFactory.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\ForeignProfitFactory.cs",
+              "RelativeToolTip": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Factories\\ForeignProfitFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:58:05.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\appsettings.json",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\appsettings.json",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T15:37:40.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:59:37.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LocalProfit.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Products\\LocalProfit.cs",
+              "RelativeDocumentMoniker": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Products\\LocalProfit.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\Products\\LocalProfit.cs",
+              "RelativeToolTip": "Utilities.DesignPatterns\\FactoryMethod-Profit\\Products\\LocalProfit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:35:21.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:36:59.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:37:02.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IProfit.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\IProfit.cs",
+              "RelativeDocumentMoniker": "Utilities.DesignPatterns\\FactoryMethod-Profit\\IProfit.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\Utilities.DesignPatterns\\FactoryMethod-Profit\\IProfit.cs",
+              "RelativeToolTip": "Utilities.DesignPatterns\\FactoryMethod-Profit\\IProfit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:35:06.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Factory Method\\Factories\\CarFactory.cs",
+              "RelativeDocumentMoniker": "DesignPatternsImplementation\\Factory Method\\Factories\\CarFactory.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Factory Method\\Factories\\CarFactory.cs",
+              "RelativeToolTip": "DesignPatternsImplementation\\Factory Method\\Factories\\CarFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:34:03.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductDetailController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Controllers\\ProductDetailController.cs",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Controllers\\ProductDetailController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Controllers\\ProductDetailController.cs",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Controllers\\ProductDetailController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:39:00.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\ProductDetail\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Views\\ProductDetail\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\ProductDetail\\Index.cshtml",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Views\\ProductDetail\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAMwCgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:37:16.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Configuration\\CustomConfiguration.cs",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Configuration\\CustomConfiguration.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Configuration\\CustomConfiguration.cs",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Configuration\\CustomConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:43:03.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T15:45:14.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:42:55.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:45:08.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:45:05.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:38:43.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Program.cs",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Program.cs",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:37:27.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:36:53.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ASPNETCore_DesignPatterns\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\ASPNETCore_DesignPatterns\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ASPNETCore_DesignPatterns\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:36:51.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d52cee1-a15c-42fd-8d30-faacc8d1dd02}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MotorCycle.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Factory Method\\Products\\MotorCycle.cs",
+              "RelativeDocumentMoniker": "DesignPatternsImplementation\\Factory Method\\Products\\MotorCycle.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Factory Method\\Products\\MotorCycle.cs",
+              "RelativeToolTip": "DesignPatternsImplementation\\Factory Method\\Products\\MotorCycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:33:58.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "DesignPatternsImplementation\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Models\\Client.cs",
+              "RelativeToolTip": "DesignPatternsImplementation\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:27:22.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d52cee1-a15c-42fd-8d30-faacc8d1dd02}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\RepositoryPattern\\IClientRepository.cs",
+              "RelativeDocumentMoniker": "DesignPatternsImplementation\\RepositoryPattern\\IClientRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\RepositoryPattern\\IClientRepository.cs",
+              "RelativeToolTip": "DesignPatternsImplementation\\RepositoryPattern\\IClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T17:50:45.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DesignPatternsImplementation.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\DesignPatternsImplementation.csproj",
+              "RelativeDocumentMoniker": "DesignPatternsImplementation\\DesignPatternsImplementation.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\DesignPatternsImplementation.csproj",
+              "RelativeToolTip": "DesignPatternsImplementation\\DesignPatternsImplementation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T17:49:16.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Program.cs",
+              "RelativeDocumentMoniker": "DesignPatternsImplementation\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Program.cs",
+              "RelativeToolTip": "DesignPatternsImplementation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T17:35:47.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SalesContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Models\\SalesContext.cs",
+              "RelativeDocumentMoniker": "DesignPatternsImplementation\\Models\\SalesContext.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Joshua Universidad\\Quinto\\Patrones\\DesignPatterns\\DesignPatterns_Solution\\DesignPatternsImplementation\\Models\\SalesContext.cs",
+              "RelativeToolTip": "DesignPatternsImplementation\\Models\\SalesContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T17:34:21.659Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
